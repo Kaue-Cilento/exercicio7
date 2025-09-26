@@ -1,0 +1,44 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+table{
+    border-collapse: collapse;
+    width: fit-content;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+}
+
+thead{
+    background-color: rgb(127, 255, 133);
+}
+
+.zona-ruim {
+  color: red;          
+  font-weight: bold;   
+  background: #ffe5e5; 
+}
+
+.liberta {
+  color: blue;
+  font-weight: bold;
+  background: #e5f0ff;
+}
+
+.sul-americana {
+  color: green;
+  font-weight: bold;
+  background: rgb(189, 253, 189);
+}
+
+.pre-liberta{
+  color: orangered;
+  font-weight: bold;
+  background: rgb(255, 208, 191);
+}

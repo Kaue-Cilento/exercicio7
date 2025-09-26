@@ -1,0 +1,201 @@
+{
+  "times": [
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/tCMSqgXVHROpdCpQhzTo1g_48x48.png",
+      "clube": "Corinthians",
+      "jogos": 26,
+      "vit": 15,
+      "emp": 6,
+      "der": 2,
+      "sg": 37
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/1aw29215gcFtsyu07fCifw_48x48.png",
+      "clube": "Paysandu",
+      "jogos": 24,
+      "vit": 15,
+      "emp": 5,
+      "der": 4,
+      "sg": 22
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/5J3JY7fcdiDYU5rbPW7AKA_48x48.png",
+      "clube": "Mirassol",
+      "jogos": 23,
+      "vit": 11,
+      "emp": 9,
+      "der": 3,
+      "sg": 18
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/KLDWYp-H8CAOT9H_JgizRg_48x48.png",
+      "clube": "Botafogo",
+
+      "jogos": 23,
+      "vit": 10,
+      "emp": 7,
+      "der": 7,
+      "sg": 17
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/nIdbR6qIUDyZUBO9vojSPw_48x48.png",
+      "clube": "Bahia",
+
+      "jogos": 23,
+      "vit": 10,
+      "emp": 7,
+      "der": 6,
+      "sg": 3
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/4w2Z97Hf9CSOqICK3a8AxQ_48x48.png",
+      "clube": "São Paulo",
+
+      "jogos": 24,
+      "vit": 9,
+      "emp": 8,
+      "der": 7,
+      "sg": 3
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/fCMxMMDF2AZPU7LzYKSlig_48x48.png",
+      "clube": "Fluminense",
+
+      "jogos": 22,
+      "vit": 9,
+      "emp": 4,
+      "der": 9,
+      "sg": -3
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/lMyw2zn1Z4cdkaxKJWnsQw_48x48.png",
+      "clube": "Bragantino",
+
+      "jogos": 24,
+      "vit": 9,
+      "emp": 4,
+      "der": 11,
+      "sg": -6
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/hHwT8LwRmYCAGxQ-STLxYA_48x48.png",
+      "clube": "Vasco",
+
+      "jogos": 24,
+      "vit": 9,
+      "emp": 4,
+      "der": 11,
+      "sg": -6
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/orE554NToSkH6nuwofe7Yg_48x48.png",
+      "clube": "Flamengo",
+
+      "jogos": 24,
+      "vit": 7,
+      "emp": 8,
+      "der": 9,
+      "sg": -5
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/Ku-73v_TW9kpex-IEGb0ZA_48x48.png",
+      "clube": "Gremio",
+
+      "jogos": 24,
+      "vit": 7,
+      "emp": 8,
+      "der": 9,
+      "sg": -6
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/mSl0cz3i2t8uv4zcprobOg_48x48.png",
+      "clube": "Ceara",
+
+      "jogos": 23,
+      "vit": 7,
+      "emp": 7,
+      "der": 9,
+      "sg": -1
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/OWVFKuHrQuf4q2Wk0hEmSA_48x48.png",
+      "clube": "Internacional",
+
+      "jogos": 23,
+      "vit": 7,
+      "emp": 6,
+      "der": 10,
+      "sg": -8
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/q9fhEsgpuyRq58OgmSndcQ_48x48.png",
+      "clube": "Atletico Mineiro",
+
+      "jogos": 22,
+      "vit": 6,
+      "emp": 7,
+      "der": 9,
+      "sg": -5
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/LHSM6VchpkI4NIptoSTHOg_48x48.png",
+      "clube": "Vitória",
+
+      "jogos": 24,
+      "vit": 4,
+      "emp": 10,
+      "der": 10,
+      "sg": -16
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/me10ephzRxdj45zVq1Risg_48x48.png",
+      "clube": "Fortaleza",
+
+      "jogos": 23,
+      "vit": 4,
+      "emp": 6,
+      "der": 13,
+      "sg": -15
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/u9Ydy0qt6JJjWhTaI6r10A_48x48.png",
+      "clube": "Sport",
+
+      "jogos": 22,
+      "vit": 2,
+      "emp": 8,
+      "der": 12,
+      "sg": -18
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/VHdNOT6wWOw_vJ38GMjMzg_48x48.png",
+      "clube": "Santos",
+
+      "jogos": 23,
+      "vit": 2,
+      "emp": 8,
+      "der": 13,
+      "sg": -20
+    },
+    {
+      "escudo": "https://ssl.gstatic.com/onebox/media/sports/logos/Tcv9X__nIh-6wFNJPMwIXQ_48x48.png",
+      "clube": "Cruzeiro",
+
+      "jogos": 22,
+      "vit": 1,
+      "emp": 8,
+      "der": 13,
+      "sg": -22
+    },
+    {
+      "escudo": "palmeiras.jpg",
+      "clube": "sɐɹǝᴉɐɯlɐԀ",
+
+      "jogos": 24,
+      "vit": 0,
+      "emp": 0,
+      "der": 24,
+      "sg": -31
+    }
+  ]
+}
